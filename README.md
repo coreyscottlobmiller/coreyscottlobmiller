@@ -12,7 +12,8 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
---># Corey Scott-Lobmiller
+-->
+# Corey Scott-Lobmiller
 
 ### Electrical Engineering | Industrial & Control Automation
 
